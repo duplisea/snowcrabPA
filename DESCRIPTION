@@ -1,0 +1,33 @@
+Package: snowcrabPA
+Type: Package
+Title: Precautionary Approach Indicators and Harvest Control Rule for
+    Northern Gulf of St. Lawrence Snow Crab
+Version: 1.0.0
+Authors@R: c(
+    person("Tom", "Bermingham", email = "tom.bermingham@dfo-mpo.gc.ca",
+           role = c("aut", "cre")),
+    person("Daniel", "Duplisea", role = "aut"))
+Description: Reads commercial and post-season survey indices, management
+    (TAC) data and the thermal habitat index for northern Gulf of
+    St. Lawrence snow crab management zones; computes standardised zone
+    indices with bootstrap intervals, habitat-weighted stock indices and
+    stock status relative to a limit reference point; derives secondary
+    (complementary) indicators; and fits and applies the zone-level harvest
+    control rule, including a retrospective comparison with past TACs.
+    This package contains only the functions used by the CSAS 11-2026
+    analysis, consolidated from 'function_crab_PA-v4.0.R', 'data.R',
+    'script.R' and the parts of 'snowcrAP' 0.1.0 those scripts relied on.
+License: file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1)
+Imports:
+    data.table,
+    readxl,
+    stats,
+    graphics,
+    utils
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
